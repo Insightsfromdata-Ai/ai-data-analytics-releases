@@ -2,11 +2,11 @@
 
 This repository hosts official release binaries, manifests, and auto-updater packages for **PRISM Data Analytics**.
 
-## Latest Release: v1.1.4
+## Latest Release: v1.1.2
 
-- **Installer**: [PRISM-Data-Analytics-Setup-1.1.4.exe](https://github.com/Insightsfromdata-Ai/ai-data-analytics-releases/releases/download/v1.1.4/PRISM-Data-Analytics-Setup-1.1.4.exe)
+- **Installer**: [PRISM-Data-Analytics-Setup-1.1.2.exe](https://github.com/Insightsfromdata-Ai/ai-data-analytics-releases/releases/download/v1.1.4/PRISM-Data-Analytics-Setup-1.1.4.exe)
 - **Manifest**: [latest.yml](latest.yml)
-- **Blockmap**: [PRISM-Data-Analytics-Setup-1.1.4.exe.blockmap](https://github.com/Insightsfromdata-Ai/ai-data-analytics-releases/releases/download/v1.1.4/PRISM-Data-Analytics-Setup-1.1.4.exe.blockmap)
+- **Blockmap**: [PRISM-Data-Analytics-Setup-1.1.2.exe.blockmap](https://github.com/Insightsfromdata-Ai/ai-data-analytics-releases/releases/download/v1.1.4/PRISM-Data-Analytics-Setup-1.1.4.exe.blockmap)
 
 ### What's New in v1.1.4
 - **In-App Auto-Updating**: Auto-updater banner with real-time download percentage progress bar and 1-click in-place update.
