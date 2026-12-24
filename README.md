@@ -1,15 +1,17 @@
-# PRISM Data Analytics Public Release Distribution
+# PRISM Data Analytics — Public Release Distribution
 
 This repository hosts official release binaries, manifests, and auto-updater packages for **PRISM Data Analytics**.
 
-## Latest Release: v1.1.2
+### Latest Release: `v1.2.0`
 
-- **Installer**: [PRISM-Data-Analytics-Setup-1.1.2.exe](https://github.com/Insightsfromdata-Ai/ai-data-analytics-releases/releases/download/v1.1.4/PRISM-Data-Analytics-Setup-1.1.4.exe)
-- **Manifest**: [latest.yml](latest.yml)
-- **Blockmap**: [PRISM-Data-Analytics-Setup-1.1.2.exe.blockmap](https://github.com/Insightsfromdata-Ai/ai-data-analytics-releases/releases/download/v1.1.4/PRISM-Data-Analytics-Setup-1.1.4.exe.blockmap)
-
-### What's New in v1.1.4
-- **In-App Auto-Updating**: Auto-updater banner with real-time download percentage progress bar and 1-click in-place update.
-- **100% Certified Deterministic Accuracy**: 107/107 automated tests PASS across all core business domains verified against decoupled Ground-Truth Oracle.
-- **Local AI Privacy**: Dual-tier AI architecture with local `qwen2.5-coder:7b` (localhost:11434) and instant fallback to high-speed deterministic engine. Zero customer data leaves the user's computer.
-- **Data Cleaning Suite**: Vectorized duplicate removal, currency coercion, and whitespace trimming with strict null preservation.
+#### 🚀 What's New & Verified in v1.2.0
+- **Interactive SQL Studio & Terminal**: Full read-only SQL workbench supporting CTEs (`WITH` clauses), window functions (`ROW_NUMBER`, `RANK`, `SUM() OVER ()`), complex multi-table subqueries, and instant 1-click visualizer export with CSV download.
+- **1-Click Blank Column Removal**: Automated scanner detects 100% empty/whitespace columns and drops them via UI scan modal, dedicated column manager, or plain English commands (`"remove blank columns"`).
+- **Excel Formula Equivalence (XLOOKUP & IFS)**: Vectorized execution of `XLOOKUP`, `VLOOKUP`, `SUMIFS`, and `COUNTIFS` without complex syntax, accessible via formula input or plain English intent.
+- **Case-Preserving Text Replacement**: Exact case-preserving string and numeric value replacement across columns (`"replace 'Pending' with 'Approved' in status"`).
+- **Python IPC Bridge Optimization**: Direct environment detection ensuring reliable vectorized Pandas execution on Windows Python 3.14+ with seamless SQLite in-memory fallback.
+- **Executive Presentation & Slide Deck Studio**: Auto-generates editable 16:9 board-ready slide decks directly from loaded dataset insights with custom template themes.
+- **Enhanced Data Imputation & Wrangling**: Point-and-click Mean, Median, Mode, and Zero imputation for numeric and categorical missing values without complex SQL/DAX.
+- **100% Deterministic Mathematical Accuracy**: Zero LLM hallucinations; all calculations are computed deterministically via SQLite and Pandas engines.
+- **1-Click Local LLM & Privacy**: Zero cloud data egress. Local `qwen2.5-coder:7b` boots and connects silently with instant deterministic fallback.
+- **Full Legal Transparency & Zero Blank-Screen Architecture**: Full React ErrorBoundary wrappers and complete 18-section EULA/Privacy Policy.
