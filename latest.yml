@@ -1,8 +1,8 @@
 version: 1.2.0
 files:
   - url: PRISM-Data-Analytics-Setup-1.2.0.exe
-    sha512: Lfdr14VrF5h8D78EjDTjuMf4l4V6MM/dLFHK4f20a7dFfd4U5LcXOvSZhS4JR9rZA+yL5j8JV09kS9qYKcSsGg==
-    size: 116894977
+    sha512: uvDgqcHWd5IaCHSamSrxCJx+8w8DFXkj4Tomr2kvmjfCb/NIfVFuteZ0Q4Fovqm4gw5UtYJEDhDekTkaUK6WDw==
+    size: 116903602
 path: PRISM-Data-Analytics-Setup-1.2.0.exe
-sha512: Lfdr14VrF5h8D78EjDTjuMf4l4V6MM/dLFHK4f20a7dFfd4U5LcXOvSZhS4JR9rZA+yL5j8JV09kS9qYKcSsGg==
-releaseDate: '2026-12-13T10:48:32.074Z'
+sha512: uvDgqcHWd5IaCHSamSrxCJx+8w8DFXkj4Tomr2kvmjfCb/NIfVFuteZ0Q4Fovqm4gw5UtYJEDhDekTkaUK6WDw==
+releaseDate: '2026-12-24T20:04:31.304Z'
